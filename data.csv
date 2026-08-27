@@ -1,0 +1,9 @@
+name,dept,score,attendance,student_result
+Aman,CSE,88,95,pass
+Priya,EE,72,88,pass
+Rahul,CSE,91,96,pass
+Sneha,ME,65,90,pass
+Vikas,CSE,45,70,fail
+Neha,EE,82,92,pass
+Rohit,ME,35,68,fail
+Anjali,CSE,78,89,pass
