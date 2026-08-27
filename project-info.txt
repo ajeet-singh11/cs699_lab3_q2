@@ -1,0 +1,5 @@
+Project Information
+
+project name : cs699 lab 3 
+course : cs699 software lab
+purpose : practice version control using git
